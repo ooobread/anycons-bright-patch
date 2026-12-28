@@ -1,0 +1,569 @@
+[
+  {
+    "display_name": "AA Anything",
+    "packageName": "com.kododake.aaanything",
+    "activityName": "com.kododake.aaanything.ui.MainActivity",
+    "drawable": "aa_anything",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "AirPush",
+    "packageName": "com.autokit.airpush.phone",
+    "activityName": "com.autokit.airpush.phone.ui.MainActivity",
+    "drawable": "airpush",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Beanbook CN",
+    "packageName": "io.github.ooobread.beanbook.expert",
+    "activityName": "io.github.pintofi.beanbook.app.MainActivity",
+    "drawable": "beanbook_cn",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "百度网盘",
+    "packageName": "com.baidu.drive.app",
+    "activityName": "com.baidu.netdisk.ui.DefaultMainActivity",
+    "drawable": "baidu_drive",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "创意工作室",
+    "packageName": "com.samsung.android.app.sketchbook",
+    "activityName": "com.samsung.android.app.sketchbook.application.DrawingActivity",
+    "drawable": "sketchbook",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "DND Sync",
+    "packageName": "com.topjohnwu.dndsync",
+    "activityName": "com.topjohnwu.dndsync.MainActivity",
+    "drawable": "dnd_sync",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "硅基动感健康",
+    "packageName": "com.sibionics.gstoc",
+    "activityName": "com.sisensing.main.SplashActivity",
+    "drawable": "sibionics_gstoc",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Multigravity",
+    "packageName": "com.ghsaimo.multigravity",
+    "activityName": "com.antigravity.mobile.MainActivity",
+    "drawable": "multigravity",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Pixel Telo",
+    "packageName": "vip.mystery0.pixel.telo",
+    "activityName": "vip.mystery0.pixel.telo.MainActivity",
+    "drawable": "pixel_telo",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Pixel Meter",
+    "packageName": "vip.mystery0.pixel.meter",
+    "activityName": "vip.mystery0.pixel.meter.MainActivity",
+    "drawable": "pixel_meter",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Pixel Snooze",
+    "packageName": "vip.mystery0.pixel.snooze",
+    "activityName": "vip.mystery0.pixel.snooze.MainActivity",
+    "drawable": "pixel_snooze",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "雀姬麻将",
+    "packageName": "com.jacksparrow.jpmajiang.android",
+    "activityName": "com.jacksparrow.jpmajiang.android.MainActivity",
+    "drawable": "jacksparrow_jpmajiang",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "日常程序+",
+    "packageName": "com.samsung.android.app.routineplus",
+    "activityName": "com.samsung.android.app.routineplus.main.RoutinePlusLauncher",
+    "drawable": "routineplus",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "星调",
+    "packageName": "io.github.oneuicontrol.app",
+    "activityName": "io.github.oneuicontrol.app.MainActivity",
+    "drawable": "oneuicontrol",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "ZFold Multi DPI",
+    "packageName": "app.foldzoom.diagnostic",
+    "activityName": "app.foldzoom.diagnostic.MainActivity",
+    "drawable": "zfold_multi_dpi",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "DevCheck",
+    "packageName": "flar2.devcheck",
+    "activityName": "flar2.devcheck.MainActivity",
+    "drawable": "devcheck",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Display Assistant",
+    "packageName": "com.samsung.android.displayassistant",
+    "activityName": "com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity",
+    "drawable": "display_assistant",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "GKD",
+    "packageName": "li.songe.gkd",
+    "activityName": "li.gkd.app.MainActivity",
+    "drawable": "gkd",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Good Guardians",
+    "packageName": "com.android.samsung.utilityapp",
+    "activityName": "com.android.samsung.utilityapp.app.presentation.welcomepage.WelcomeActivity",
+    "drawable": "good_guardians",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Integrity Checker",
+    "packageName": "gr.nikolasspyr.integritycheck",
+    "activityName": "gr.nikolasspyr.integritycheck.MainActivity",
+    "drawable": "integrity_checker",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "酷安",
+    "packageName": "com.coolapk.market",
+    "activityName": "com.coolapk.market.view.main.MainActivity",
+    "drawable": "coolapk_market",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "MacroDroid",
+    "packageName": "com.arlosoft.macrodroid",
+    "activityName": "com.arlosoft.macrodroid.intro.IntroActivity",
+    "drawable": "macrodroid",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Nice Catch",
+    "packageName": "com.samsung.android.app.goodcatch",
+    "activityName": "com.samsung.android.app.goodcatch.main.activity.MainActivity",
+    "drawable": "nice_catch",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "游戏助推器+",
+    "packageName": "com.samsung.android.game.honeyplayplus",
+    "activityName": "com.samsung.android.game.honeyplayplus.main.ui.LaunchActivity",
+    "drawable": "game_honeyplayplus",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "动卡空间",
+    "packageName": "com.citiccard.mobilebank",
+    "activityName": "com.citiccard.mobilebankapp.LaunchActivity",
+    "drawable": "citiccard_mobilebank",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "京东金融",
+    "packageName": "com.jd.jrapp",
+    "activityName": "com.jd.jrapp.bm.mainbox.main.MainActivity",
+    "drawable": "jd_jrapp",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "中国银行",
+    "packageName": "com.chinamworld.bocmbci",
+    "activityName": "com.boc.bocsoft.mobile.bocmobile.buss.system.splash.SplashActivity",
+    "drawable": "chinamworld_bocmbci",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "招商银行",
+    "packageName": "cmb.pb",
+    "activityName": "cmb.pb.app.mainframe.container.PBMainActivity",
+    "drawable": "cmb_pb",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "中信银行",
+    "packageName": "com.ecitic.bank.mobile",
+    "activityName": "com.ecitic.bank.mobile.ui.SplashActivity",
+    "drawable": "ecitic_bank",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Cronometer",
+    "packageName": "com.cronometer.android.gold",
+    "activityName": "com.cronometer.cronometer.MainActivity",
+    "drawable": "cronometer",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Runna",
+    "packageName": "com.runbuddy.prod",
+    "activityName": "com.runbuddyapp.MainActivity",
+    "drawable": "runna",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Yazio",
+    "packageName": "com.yazio.android",
+    "activityName": "yazio.feature.MainActivity",
+    "drawable": "yazio",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "YUNMAI",
+    "packageName": "com.yunmai.scaleen",
+    "activityName": "com.yunmai.scaleen.ui.WelcomeActivity",
+    "drawable": "yunmai",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Aqara Home",
+    "packageName": "com.lumiunited.aqarahome.play",
+    "activityName": "com.lumiunited.aqara.main.SplashActivity",
+    "drawable": "aqara_home",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "贝壳",
+    "packageName": "com.lianjia.beike",
+    "activityName": "com.lianjia.activity.MainActivity",
+    "drawable": "lianjia_beike",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "海尔智家",
+    "packageName": "com.haier.uhome.uplus",
+    "activityName": "com.haier.uhome.uplus.main.MainActivity",
+    "drawable": "uhome_uplus",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "追觅",
+    "packageName": "com.dreame.smartlife",
+    "activityName": "com.dreame.smartlife.ui.activity.SplashActivity",
+    "drawable": "dreame_smartlife",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "AMdroid",
+    "packageName": "com.amdroidalarmclock.amdroid",
+    "activityName": "com.amdroidalarmclock.amdroid.MainActivity",
+    "drawable": "amdroid",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Tomato",
+    "packageName": "org.nsh07.pomodoro",
+    "activityName": "org.nsh07.pomodoro.MainActivity",
+    "drawable": "tomato",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Wear Alarm Sync",
+    "packageName": "com.neolabs.alarm4",
+    "activityName": "com.neolabs.alarm4.MainActivity",
+    "drawable": "wear_alarm_sync",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "大麦",
+    "packageName": "cn.damai",
+    "activityName": "cn.damai.launcher.splash.SplashMainActivity",
+    "drawable": "damai",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "淘票票",
+    "packageName": "com.taobao.movie.android",
+    "activityName": "com.taobao.movie.android.app.home.activity.MainActivity",
+    "drawable": "taobao_movie",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "盒马",
+    "packageName": "com.wudaokou.hippo",
+    "activityName": "com.wudaokou.hippo.launcher.splash.SplashActivity",
+    "drawable": "wudaokou_hippo",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "七鲜",
+    "packageName": "com.xstore.sevenfresh",
+    "activityName": "com.xstore.sevenfresh.modules.MainActivity",
+    "drawable": "xstore_sevenfresh",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "NotiStar",
+    "packageName": "com.samsung.systemui.notilus",
+    "activityName": "com.samsung.systemui.notilus.NotiCenterPage",
+    "drawable": "notistar",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "晶御智能",
+    "packageName": "com.bshg.homeconnect.android.release.china",
+    "activityName": "com.bshg.homeconnect.app.ui2019.navigation.BottomNavigationActivity.Bosch",
+    "drawable": "release_china",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "WeLink",
+    "packageName": "com.huawei.works",
+    "activityName": "huawei.w3.ui.welcome.W3SplashScreenActivity",
+    "drawable": "welink",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "个人税费",
+    "packageName": "cn.gov.tax.its",
+    "activityName": "cn.gov.tax.its.MainActivity",
+    "drawable": "tax_its",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "雪球",
+    "packageName": "com.xueqiu.android",
+    "activityName": "com.xueqiu.android.view.WelcomeActivityAlias",
+    "drawable": "xueqiu",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Cuto壁纸",
+    "packageName": "com.sspai.cuto.android",
+    "activityName": "net.dchdc.cuto.ui.main.SplashActivity",
+    "drawable": "sspai_cuto",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "仙境",
+    "packageName": "com.samsung.android.wonderland.wallpaper",
+    "activityName": "com.samsung.android.wonderland.wallpaper.settings.LandingActivity",
+    "drawable": "wonderland_wallpaper",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Bebird",
+    "packageName": "com.molink.john.hummingbird",
+    "activityName": "com.molink.john.hummingbird.activity.SplashActivity",
+    "drawable": "bebird",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "GlucoDataHandler",
+    "packageName": "de.michelinside.glucodatahandler",
+    "activityName": "de.michelinside.glucodatahandler.MainActivity",
+    "drawable": "glucodatahandler",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "Aurora Store",
+    "packageName": "com.aurora.store",
+    "activityName": "com.aurora.store.ComposeActivity",
+    "drawable": "aurora_store",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "ObtainX",
+    "packageName": "dev.bikram.obtainx",
+    "activityName": "dev.imranr.obtainium.MainActivity",
+    "drawable": "obtainx",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "夸克",
+    "packageName": "com.quark.browser",
+    "activityName": "com.ucpro.MainActivity",
+    "drawable": "quark_browser",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "小宇宙",
+    "packageName": "app.podcast.cosmos",
+    "activityName": "app.podcast.cosmos.default",
+    "drawable": "podcast_cosmos",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "腾讯视频",
+    "packageName": "com.tencent.qqlive",
+    "activityName": "com.tencent.qqlive.ona.activity.SplashHomeActivity",
+    "drawable": "tencent_qqlive",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "VidHub",
+    "packageName": "com.oumi.utility.media.hub",
+    "activityName": "com.mac.utility.media.hub.ui.main.MainActivity",
+    "drawable": "vidhub",
+    "category": "duplicate_template"
+  },
+  {
+    "display_name": "极空间",
+    "packageName": "com.zentraedi.zspace",
+    "activityName": "com.zentraedi.zspace.activity.SplashActivity",
+    "drawable": "zspace",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "锐捷睿易",
+    "packageName": "cn.com.ruijie.ywl",
+    "activityName": "cn.com.ruijie.ywl.MainActivity",
+    "drawable": "ruijie_ywl",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "携程旅行",
+    "packageName": "ctrip.android.view",
+    "activityName": "ctrip.business.splash.CtripSplashActivity",
+    "drawable": "ctrip",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "铁路12306",
+    "packageName": "com.MobileTicket",
+    "activityName": "com.MobileTicket.ui.activity.WelcomeGuideActivity",
+    "drawable": "railway_12306",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "中国国航",
+    "packageName": "com.rytong.airchina",
+    "activityName": "com.rytong.airchina.unility.splash.activity.SplashActivity",
+    "drawable": "airchina",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "腾讯体育",
+    "packageName": "com.tencent.qqsports",
+    "activityName": "com.tencent.qqsports.ui.SplashActivity",
+    "drawable": "tencent_sports",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "BuzzerBeater",
+    "packageName": "app.buzzerbeater",
+    "activityName": "com.buzzerbeater.buzzerbeater.MainActivity",
+    "drawable": "buzzerbeater",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "Cast to Sonos",
+    "packageName": "com.urmiaworks.roomwave",
+    "activityName": "app.roomwave.ChristmasLauncher",
+    "drawable": "cast_to_sonos",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "Keys Cafe",
+    "packageName": "com.samsung.android.keyscafe",
+    "activityName": "com.samsung.android.keyscafe.main.ui.KeysCafeSplashActivity",
+    "drawable": "keys_cafe",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "zFont 3",
+    "packageName": "com.htetznaing.zfont2",
+    "activityName": "com.htetz.zfontcompose.MainActivity",
+    "drawable": "zfont_3",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "知乎",
+    "packageName": "com.zhihu.android",
+    "activityName": "com.zhihu.android.app.ui.activity.LauncherActivity",
+    "drawable": "zhihu",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "美团",
+    "packageName": "com.sankuai.meituan",
+    "activityName": "com.meituan.android.pt.homepage.activity.MainActivity",
+    "drawable": "meituan",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "FlClash",
+    "packageName": "com.follow.clash",
+    "activityName": "com.follow.clash.MainActivity",
+    "drawable": "flclash",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "TapTap",
+    "packageName": "com.taptap",
+    "activityName": "com.play.taptap.ui.SplashAct",
+    "drawable": "taptap",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "中国电信",
+    "packageName": "com.ct.client",
+    "activityName": "com.ct.client.activity.SplashActivity",
+    "drawable": "china_telecom",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "微信输入法",
+    "packageName": "com.tencent.wetype",
+    "activityName": "com.tencent.wetype.plugin.hld.reactnative.activity.ImeMainSettingActivity",
+    "drawable": "wechat_keyboard",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "Galaxy Enhance-X",
+    "packageName": "com.samsung.android.imageenhancer",
+    "activityName": "com.samsung.android.imageenhancer.presentation.activities.MainActivity",
+    "drawable": "galaxy_enhance_x",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "相册助手",
+    "packageName": "com.samsung.android.gallery.assistant.app",
+    "activityName": "com.samsung.android.gallery.assistant.app.activity.launcher.LauncherActivity",
+    "drawable": "gallery_assistant",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "Pixel icon pack",
+    "packageName": "ru.pt.iconpack.pixel",
+    "activityName": "ru.pt.iconpack.pixel.activities.MainActivity",
+    "drawable": "pixel_icon_pack",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "密钥认证",
+    "packageName": "io.github.vvb2060.keyattestation",
+    "activityName": "io.github.vvb2060.keyattestation.home.HomeActivity",
+    "drawable": "key_attestation",
+    "category": "singleton_generic"
+  },
+  {
+    "display_name": "Antigravity",
+    "packageName": "com.google.android.apps.antigravity",
+    "activityName": "com.google.android.apps.antigravity.mobile.MobileMainActivity",
+    "drawable": "antigravity",
+    "category": "extra_unthemed"
+  },
+  {
+    "display_name": "Pixel Text",
+    "packageName": "vip.mystery0.pixel.text",
+    "activityName": "vip.mystery0.pixel.text.launcher.Identity_pixel_text_classic",
+    "drawable": "pixel_text",
+    "category": "extra_unthemed"
+  }
+]

@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Anycons Bright Patch for Niagara Launcher (81 apps) -->
+
+    <!-- AA Anything -->
+    <item
+        component="ComponentInfo{com.kododake.aaanything/com.kododake.aaanything.ui.MainActivity}"
+        drawable="aa_anything" />
+    <!-- AirPush -->
+    <item
+        component="ComponentInfo{com.autokit.airpush.phone/com.autokit.airpush.phone.ui.MainActivity}"
+        drawable="airpush" />
+    <!-- Beanbook CN -->
+    <item
+        component="ComponentInfo{io.github.ooobread.beanbook.expert/io.github.pintofi.beanbook.app.MainActivity}"
+        drawable="beanbook_cn" />
+    <!-- 百度网盘 -->
+    <item
+        component="ComponentInfo{com.baidu.drive.app/com.baidu.netdisk.ui.DefaultMainActivity}"
+        drawable="baidu_drive" />
+    <!-- 创意工作室 -->
+    <item
+        component="ComponentInfo{com.samsung.android.app.sketchbook/com.samsung.android.app.sketchbook.application.DrawingActivity}"
+        drawable="sketchbook" />
+    <!-- DND Sync -->
+    <item
+        component="ComponentInfo{com.topjohnwu.dndsync/com.topjohnwu.dndsync.MainActivity}"
+        drawable="dnd_sync" />
+    <!-- 硅基动感健康 -->
+    <item
+        component="ComponentInfo{com.sibionics.gstoc/com.sisensing.main.SplashActivity}"
+        drawable="sibionics_gstoc" />
+    <!-- Multigravity -->
+    <item
+        component="ComponentInfo{com.ghsaimo.multigravity/com.antigravity.mobile.MainActivity}"
+        drawable="multigravity" />
+    <!-- Pixel Telo -->
+    <item
+        component="ComponentInfo{vip.mystery0.pixel.telo/vip.mystery0.pixel.telo.MainActivity}"
+        drawable="pixel_telo" />
+    <!-- Pixel Meter -->
+    <item
+        component="ComponentInfo{vip.mystery0.pixel.meter/vip.mystery0.pixel.meter.MainActivity}"
+        drawable="pixel_meter" />
+    <!-- Pixel Snooze -->
+    <item
+        component="ComponentInfo{vip.mystery0.pixel.snooze/vip.mystery0.pixel.snooze.MainActivity}"
+        drawable="pixel_snooze" />
+    <!-- 雀姬麻将 -->
+    <item
+        component="ComponentInfo{com.jacksparrow.jpmajiang.android/com.jacksparrow.jpmajiang.android.MainActivity}"
+        drawable="jacksparrow_jpmajiang" />
+    <!-- 日常程序+ -->
+    <item
+        component="ComponentInfo{com.samsung.android.app.routineplus/com.samsung.android.app.routineplus.main.RoutinePlusLauncher}"
+        drawable="routineplus" />
+    <!-- 星调 -->
+    <item
+        component="ComponentInfo{io.github.oneuicontrol.app/io.github.oneuicontrol.app.MainActivity}"
+        drawable="oneuicontrol" />
+    <!-- ZFold Multi DPI -->
+    <item
+        component="ComponentInfo{app.foldzoom.diagnostic/app.foldzoom.diagnostic.MainActivity}"
+        drawable="zfold_multi_dpi" />
+    <!-- DevCheck -->
+    <item
+        component="ComponentInfo{flar2.devcheck/flar2.devcheck.MainActivity}"
+        drawable="devcheck" />
+    <!-- Display Assistant -->
+    <item
+        component="ComponentInfo{com.samsung.android.displayassistant/com.samsung.android.displayassistant.presentation.ui.main.DisplayAssistantMainActivity}"
+        drawable="display_assistant" />
+    <!-- GKD -->
+    <item
+        component="ComponentInfo{li.songe.gkd/li.gkd.app.MainActivity}"
+        drawable="gkd" />
+    <!-- Good Guardians -->
+    <item
+        component="ComponentInfo{com.android.samsung.utilityapp/com.android.samsung.utilityapp.app.presentation.welcomepage.WelcomeActivity}"
+        drawable="good_guardians" />
+    <!-- Integrity Checker -->
+    <item
+        component="ComponentInfo{gr.nikolasspyr.integritycheck/gr.nikolasspyr.integritycheck.MainActivity}"
+        drawable="integrity_checker" />
+    <!-- 酷安 -->
+    <item
+        component="ComponentInfo{com.coolapk.market/com.coolapk.market.view.main.MainActivity}"
+        drawable="coolapk_market" />
+    <!-- MacroDroid -->
+    <item
+        component="ComponentInfo{com.arlosoft.macrodroid/com.arlosoft.macrodroid.intro.IntroActivity}"
+        drawable="macrodroid" />
+    <!-- Nice Catch -->
+    <item
+        component="ComponentInfo{com.samsung.android.app.goodcatch/com.samsung.android.app.goodcatch.main.activity.MainActivity}"
+        drawable="nice_catch" />
+    <!-- 游戏助推器+ -->
+    <item
+        component="ComponentInfo{com.samsung.android.game.honeyplayplus/com.samsung.android.game.honeyplayplus.main.ui.LaunchActivity}"
+        drawable="game_honeyplayplus" />
+    <!-- 动卡空间 -->
+    <item
+        component="ComponentInfo{com.citiccard.mobilebank/com.citiccard.mobilebankapp.LaunchActivity}"
+        drawable="citiccard_mobilebank" />
+    <!-- 京东金融 -->
+    <item
+        component="ComponentInfo{com.jd.jrapp/com.jd.jrapp.bm.mainbox.main.MainActivity}"
+        drawable="jd_jrapp" />
+    <!-- 中国银行 -->
+    <item
+        component="ComponentInfo{com.chinamworld.bocmbci/com.boc.bocsoft.mobile.bocmobile.buss.system.splash.SplashActivity}"
+        drawable="chinamworld_bocmbci" />
+    <!-- 招商银行 -->
+    <item
+        component="ComponentInfo{cmb.pb/cmb.pb.app.mainframe.container.PBMainActivity}"
+        drawable="cmb_pb" />
+    <!-- 中信银行 -->
+    <item
+        component="ComponentInfo{com.ecitic.bank.mobile/com.ecitic.bank.mobile.ui.SplashActivity}"
+        drawable="ecitic_bank" />
+    <!-- Cronometer -->
+    <item
+        component="ComponentInfo{com.cronometer.android.gold/com.cronometer.cronometer.MainActivity}"
+        drawable="cronometer" />
+    <!-- Runna -->
+    <item
+        component="ComponentInfo{com.runbuddy.prod/com.runbuddyapp.MainActivity}"
+        drawable="runna" />
+    <!-- Yazio -->
+    <item
+        component="ComponentInfo{com.yazio.android/yazio.feature.MainActivity}"
+        drawable="yazio" />
+    <!-- YUNMAI -->
+    <item
+        component="ComponentInfo{com.yunmai.scaleen/com.yunmai.scaleen.ui.WelcomeActivity}"
+        drawable="yunmai" />
+    <!-- Aqara Home -->
+    <item
+        component="ComponentInfo{com.lumiunited.aqarahome.play/com.lumiunited.aqara.main.SplashActivity}"
+        drawable="aqara_home" />
+    <!-- 贝壳 -->
+    <item
+        component="ComponentInfo{com.lianjia.beike/com.lianjia.activity.MainActivity}"
+        drawable="lianjia_beike" />
+    <!-- 海尔智家 -->
+    <item
+        component="ComponentInfo{com.haier.uhome.uplus/com.haier.uhome.uplus.main.MainActivity}"
+        drawable="uhome_uplus" />
+    <!-- 追觅 -->
+    <item
+        component="ComponentInfo{com.dreame.smartlife/com.dreame.smartlife.ui.activity.SplashActivity}"
+        drawable="dreame_smartlife" />
+    <!-- AMdroid -->
+    <item
+        component="ComponentInfo{com.amdroidalarmclock.amdroid/com.amdroidalarmclock.amdroid.MainActivity}"
+        drawable="amdroid" />
+    <!-- Tomato -->
+    <item
+        component="ComponentInfo{org.nsh07.pomodoro/org.nsh07.pomodoro.MainActivity}"
+        drawable="tomato" />
+    <!-- Wear Alarm Sync -->
+    <item
+        component="ComponentInfo{com.neolabs.alarm4/com.neolabs.alarm4.MainActivity}"
+        drawable="wear_alarm_sync" />
+    <!-- 大麦 -->
+    <item
+        component="ComponentInfo{cn.damai/cn.damai.launcher.splash.SplashMainActivity}"
+        drawable="damai" />
+    <!-- 淘票票 -->
+    <item
+        component="ComponentInfo{com.taobao.movie.android/com.taobao.movie.android.app.home.activity.MainActivity}"
+        drawable="taobao_movie" />
+    <!-- 盒马 -->
+    <item
+        component="ComponentInfo{com.wudaokou.hippo/com.wudaokou.hippo.launcher.splash.SplashActivity}"
+        drawable="wudaokou_hippo" />
+    <!-- 七鲜 -->
+    <item
+        component="ComponentInfo{com.xstore.sevenfresh/com.xstore.sevenfresh.modules.MainActivity}"
+        drawable="xstore_sevenfresh" />
+    <!-- NotiStar -->
+    <item
+        component="ComponentInfo{com.samsung.systemui.notilus/com.samsung.systemui.notilus.NotiCenterPage}"
+        drawable="notistar" />
+    <!-- 晶御智能 -->
+    <item
+        component="ComponentInfo{com.bshg.homeconnect.android.release.china/com.bshg.homeconnect.app.ui2019.navigation.BottomNavigationActivity.Bosch}"
+        drawable="release_china" />
+    <!-- WeLink -->
+    <item
+        component="ComponentInfo{com.huawei.works/huawei.w3.ui.welcome.W3SplashScreenActivity}"
+        drawable="welink" />
+    <!-- 个人税费 -->
+    <item
+        component="ComponentInfo{cn.gov.tax.its/cn.gov.tax.its.MainActivity}"
+        drawable="tax_its" />
+    <!-- 雪球 -->
+    <item
+        component="ComponentInfo{com.xueqiu.android/com.xueqiu.android.view.WelcomeActivityAlias}"
+        drawable="xueqiu" />
+    <!-- Cuto壁纸 -->
+    <item
+        component="ComponentInfo{com.sspai.cuto.android/net.dchdc.cuto.ui.main.SplashActivity}"
+        drawable="sspai_cuto" />
+    <!-- 仙境 -->
+    <item
+        component="ComponentInfo{com.samsung.android.wonderland.wallpaper/com.samsung.android.wonderland.wallpaper.settings.LandingActivity}"
+        drawable="wonderland_wallpaper" />
+    <!-- Bebird -->
+    <item
+        component="ComponentInfo{com.molink.john.hummingbird/com.molink.john.hummingbird.activity.SplashActivity}"
+        drawable="bebird" />
+    <!-- GlucoDataHandler -->
+    <item
+        component="ComponentInfo{de.michelinside.glucodatahandler/de.michelinside.glucodatahandler.MainActivity}"
+        drawable="glucodatahandler" />
+    <!-- Aurora Store -->
+    <item
+        component="ComponentInfo{com.aurora.store/com.aurora.store.ComposeActivity}"
+        drawable="aurora_store" />
+    <!-- ObtainX -->
+    <item
+        component="ComponentInfo{dev.bikram.obtainx/dev.imranr.obtainium.MainActivity}"
+        drawable="obtainx" />
+    <!-- 夸克 -->
+    <item
+        component="ComponentInfo{com.quark.browser/com.ucpro.MainActivity}"
+        drawable="quark_browser" />
+    <!-- 小宇宙 -->
+    <item
+        component="ComponentInfo{app.podcast.cosmos/app.podcast.cosmos.default}"
+        drawable="podcast_cosmos" />
+    <!-- 腾讯视频 -->
+    <item
+        component="ComponentInfo{com.tencent.qqlive/com.tencent.qqlive.ona.activity.SplashHomeActivity}"
+        drawable="tencent_qqlive" />
+    <!-- VidHub -->
+    <item
+        component="ComponentInfo{com.oumi.utility.media.hub/com.mac.utility.media.hub.ui.main.MainActivity}"
+        drawable="vidhub" />
+    <!-- 极空间 -->
+    <item
+        component="ComponentInfo{com.zentraedi.zspace/com.zentraedi.zspace.activity.SplashActivity}"
+        drawable="zspace" />
+    <!-- 锐捷睿易 -->
+    <item
+        component="ComponentInfo{cn.com.ruijie.ywl/cn.com.ruijie.ywl.MainActivity}"
+        drawable="ruijie_ywl" />
+    <!-- 携程旅行 -->
+    <item
+        component="ComponentInfo{ctrip.android.view/ctrip.business.splash.CtripSplashActivity}"
+        drawable="ctrip" />
+    <!-- 铁路12306 -->
+    <item
+        component="ComponentInfo{com.MobileTicket/com.MobileTicket.ui.activity.WelcomeGuideActivity}"
+        drawable="railway_12306" />
+    <!-- 中国国航 -->
+    <item
+        component="ComponentInfo{com.rytong.airchina/com.rytong.airchina.unility.splash.activity.SplashActivity}"
+        drawable="airchina" />
+    <!-- 腾讯体育 -->
+    <item
+        component="ComponentInfo{com.tencent.qqsports/com.tencent.qqsports.ui.SplashActivity}"
+        drawable="tencent_sports" />
+    <!-- BuzzerBeater -->
+    <item
+        component="ComponentInfo{app.buzzerbeater/com.buzzerbeater.buzzerbeater.MainActivity}"
+        drawable="buzzerbeater" />
+    <!-- Cast to Sonos -->
+    <item
+        component="ComponentInfo{com.urmiaworks.roomwave/app.roomwave.ChristmasLauncher}"
+        drawable="cast_to_sonos" />
+    <!-- Keys Cafe -->
+    <item
+        component="ComponentInfo{com.samsung.android.keyscafe/com.samsung.android.keyscafe.main.ui.KeysCafeSplashActivity}"
+        drawable="keys_cafe" />
+    <!-- zFont 3 -->
+    <item
+        component="ComponentInfo{com.htetznaing.zfont2/com.htetz.zfontcompose.MainActivity}"
+        drawable="zfont_3" />
+    <!-- 知乎 -->
+    <item
+        component="ComponentInfo{com.zhihu.android/com.zhihu.android.app.ui.activity.LauncherActivity}"
+        drawable="zhihu" />
+    <!-- 美团 -->
+    <item
+        component="ComponentInfo{com.sankuai.meituan/com.meituan.android.pt.homepage.activity.MainActivity}"
+        drawable="meituan" />
+    <!-- FlClash -->
+    <item
+        component="ComponentInfo{com.follow.clash/com.follow.clash.MainActivity}"
+        drawable="flclash" />
+    <!-- TapTap -->
+    <item
+        component="ComponentInfo{com.taptap/com.play.taptap.ui.SplashAct}"
+        drawable="taptap" />
+    <!-- 中国电信 -->
+    <item
+        component="ComponentInfo{com.ct.client/com.ct.client.activity.SplashActivity}"
+        drawable="china_telecom" />
+    <!-- 微信输入法 -->
+    <item
+        component="ComponentInfo{com.tencent.wetype/com.tencent.wetype.plugin.hld.reactnative.activity.ImeMainSettingActivity}"
+        drawable="wechat_keyboard" />
+    <!-- Galaxy Enhance-X -->
+    <item
+        component="ComponentInfo{com.samsung.android.imageenhancer/com.samsung.android.imageenhancer.presentation.activities.MainActivity}"
+        drawable="galaxy_enhance_x" />
+    <!-- 相册助手 -->
+    <item
+        component="ComponentInfo{com.samsung.android.gallery.assistant.app/com.samsung.android.gallery.assistant.app.activity.launcher.LauncherActivity}"
+        drawable="gallery_assistant" />
+    <!-- Pixel icon pack -->
+    <item
+        component="ComponentInfo{ru.pt.iconpack.pixel/ru.pt.iconpack.pixel.activities.MainActivity}"
+        drawable="pixel_icon_pack" />
+    <!-- 密钥认证 -->
+    <item
+        component="ComponentInfo{io.github.vvb2060.keyattestation/io.github.vvb2060.keyattestation.home.HomeActivity}"
+        drawable="key_attestation" />
+    <!-- Antigravity -->
+    <item
+        component="ComponentInfo{com.google.android.apps.antigravity/com.google.android.apps.antigravity.mobile.MobileMainActivity}"
+        drawable="antigravity" />
+    <!-- Pixel Text -->
+    <item
+        component="ComponentInfo{vip.mystery0.pixel.text/vip.mystery0.pixel.text.launcher.Identity_pixel_text_classic}"
+        drawable="pixel_text" />
+
+</resources>
