@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Anycons Bright Patch for Niagara Launcher (82 apps) -->
+    <!-- Anycons Bright Patch for Niagara Launcher (84 apps) -->
 
     <!-- AA Anything -->
     <item
@@ -336,5 +336,13 @@
     <item
         component="ComponentInfo{com.tantron.assistant/com.tantron.assistant.MainActivity}"
         drawable="xiaotai_assistant" />
+    <!-- AnyAuto -->
+    <item
+        component="ComponentInfo{com.mag.anyauto/com.mag.anyauto.MainActivity}"
+        drawable="anyauto" />
+    <!-- UnknownAuto -->
+    <item
+        component="ComponentInfo{com.mag.unknownauto/com.mag.unknownauto.InstallActivity}"
+        drawable="unknownauto" />
 
 </resources>

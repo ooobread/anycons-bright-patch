@@ -576,5 +576,19 @@
     ],
     "drawable": "xiaotai_assistant",
     "category": "extra_unthemed"
+  },
+  {
+    "display_name": "AnyAuto",
+    "packageName": "com.mag.anyauto",
+    "activityName": "com.mag.anyauto.MainActivity",
+    "drawable": "anyauto",
+    "category": "extra_unthemed"
+  },
+  {
+    "display_name": "UnknownAuto",
+    "packageName": "com.mag.unknownauto",
+    "activityName": "com.mag.unknownauto.InstallActivity",
+    "drawable": "unknownauto",
+    "category": "extra_unthemed"
   }
 ]

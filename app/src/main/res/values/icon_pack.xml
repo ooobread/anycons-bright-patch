@@ -83,6 +83,8 @@
         <item>antigravity</item>
         <item>pixel_text</item>
         <item>xiaotai_assistant</item>
+        <item>anyauto</item>
+        <item>unknownauto</item>
     </string-array>
     <string-array name="all_icons" translatable="false">
         <item>aa_anything</item>
@@ -167,5 +169,7 @@
         <item>antigravity</item>
         <item>pixel_text</item>
         <item>xiaotai_assistant</item>
+        <item>anyauto</item>
+        <item>unknownauto</item>
     </string-array>
 </resources>

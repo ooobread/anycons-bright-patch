@@ -1,5 +1,5 @@
 """
-Catalog of all 82 Anycons Bright Patch icons (59 duplicate-template + 20 singleton + 3 extra)
+Catalog of all 84 Anycons Bright Patch icons (59 duplicate-template + 20 singleton + 5 extra)
 plus the pack logo `ic_pack_logo`.
 
 Design System (matched to measured Niagara Launcher Anycons Bright pixels):
@@ -606,6 +606,23 @@ BESPOKE_ICONS: dict[str, tuple[str, str]] = {
               stroke="#E4F884" stroke-width="20" stroke-linecap="round"/>
         <path d="M354 188 H296 A34 34 0 0 0 262 222 V336"
               fill="none" stroke="{WHITE}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+    """),
+
+    "anyauto": ("#6C9EF2", f"""
+        <rect x="176" y="158" width="194" height="126" rx="24" fill="{WHITE}" {S18}/>
+        <rect x="252" y="186" width="90" height="70" rx="14" fill="#FA9668" {S14}/>
+        <rect x="142" y="220" width="74" height="134" rx="20" fill="#FA9668" {S18}/>
+        <line x1="168" y1="330" x2="190" y2="330" stroke="{STROKE}" stroke-width="10" stroke-linecap="round"/>
+    """),
+
+    "unknownauto": ("#6ED4AE", f"""
+        <path d="M168 214 L188 164 H276 L296 214 Z" fill="{WHITE}" {S18}/>
+        <rect x="142" y="210" width="180" height="82" rx="25" fill="{WHITE}" {S18}/>
+        <line x1="168" y1="294" x2="168" y2="314" {S18}/>
+        <circle cx="180" cy="251" r="12" fill="#6ED4AE" {S14}/>
+        <circle cx="280" cy="251" r="12" fill="#6ED4AE" {S14}/>
+        <circle cx="329" cy="311" r="45" fill="#F6CE64" {S16}/>
+        <path d="M309 311 L323 325 L350 296" fill="none" {S16}/>
     """),
 
     # ------------------------------------------------------------------
