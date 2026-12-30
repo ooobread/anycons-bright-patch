@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Anycons Bright 补丁</string>
-    <string name="app_subtitle">Niagara Launcher 专属增补图标包 · 收录 81 枚图标</string>
+    <string name="app_subtitle">Niagara Launcher 专属增补图标包 · 收录 82 枚图标</string>
     <string name="usage_guide">使用方式（保留全局 Anycons Bright 主题）：\n\n1. 在 Niagara Launcher 全局设置中继续保持「外观 → 图标包 → Anycons → Bright」。\n\n2. 在应用列表中长按缺失或复用通用模板的应用，点击左侧图标进入「编辑图标」。\n\n3. 选择「Anycons Bright 补丁」：由于已按 ComponentInfo 精确映射 appfilter.xml，对应专属图标会自动置顶显示，点一下即可完成替换。\n\n4. 也可将本应用在 Niagara 中隐藏，不影响图标包正常生效。</string>
 </resources>

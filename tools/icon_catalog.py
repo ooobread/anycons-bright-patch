@@ -1,5 +1,5 @@
 """
-Catalog of all 81 Anycons Bright Patch icons (59 duplicate-template + 20 singleton + 2 extra)
+Catalog of all 82 Anycons Bright Patch icons (59 duplicate-template + 20 singleton + 3 extra)
 plus the pack logo `ic_pack_logo`.
 
 Design System (matched to measured Niagara Launcher Anycons Bright pixels):
@@ -595,6 +595,17 @@ BESPOKE_ICONS: dict[str, tuple[str, str]] = {
         <path d="M256 150 L348 338 C352 346 344 354 334 350 L256 316 L178 350 C168 354 160 346 164 338 Z"
               fill="{WHITE}" {S18}/>
         <circle cx="256" cy="252" r="24" fill="#889EF2" {S16}/>
+    """),
+
+    "xiaotai_assistant": ("#8AD068", f"""
+        <line x1="158" y1="188" x2="216" y2="188"
+              stroke="{STROKE}" stroke-width="48" stroke-linecap="round"/>
+        <path d="M354 188 H296 A34 34 0 0 0 262 222 V336"
+              fill="none" stroke="{STROKE}" stroke-width="48" stroke-linecap="round" stroke-linejoin="round"/>
+        <line x1="158" y1="188" x2="216" y2="188"
+              stroke="#E4F884" stroke-width="20" stroke-linecap="round"/>
+        <path d="M354 188 H296 A34 34 0 0 0 262 222 V336"
+              fill="none" stroke="{WHITE}" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
     """),
 
     # ------------------------------------------------------------------

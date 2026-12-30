@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Anycons Bright Patch for Niagara Launcher (81 apps) -->
+    <!-- Anycons Bright Patch for Niagara Launcher (82 apps) -->
 
     <!-- AA Anything -->
     <item
@@ -326,5 +326,15 @@
     <item
         component="ComponentInfo{vip.mystery0.pixel.text/vip.mystery0.pixel.text.launcher.Identity_pixel_text_classic}"
         drawable="pixel_text" />
+    <!-- 小泰助手 -->
+    <item
+        component="ComponentInfo{com.ttg.smarthome/com.ttg.smarthome.activity.start.StartActivity}"
+        drawable="xiaotai_assistant" />
+    <item
+        component="ComponentInfo{com.ttg.smarthome/com.ttg.smarthome.activity.main.MainActivity}"
+        drawable="xiaotai_assistant" />
+    <item
+        component="ComponentInfo{com.tantron.assistant/com.tantron.assistant.MainActivity}"
+        drawable="xiaotai_assistant" />
 
 </resources>

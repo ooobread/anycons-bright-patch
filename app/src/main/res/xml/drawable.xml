@@ -61,7 +61,7 @@
     <item drawable="podcast_cosmos" />
     <item drawable="tencent_qqlive" />
     <item drawable="vidhub" />
-    <category title="独苗与增补修复 (22)" />
+    <category title="独苗与增补修复 (23)" />
     <item drawable="zspace" />
     <item drawable="ruijie_ywl" />
     <item drawable="ctrip" />
@@ -84,4 +84,5 @@
     <item drawable="key_attestation" />
     <item drawable="antigravity" />
     <item drawable="pixel_text" />
+    <item drawable="xiaotai_assistant" />
 </resources>

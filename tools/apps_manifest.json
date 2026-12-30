@@ -565,5 +565,16 @@
     "activityName": "vip.mystery0.pixel.text.launcher.Identity_pixel_text_classic",
     "drawable": "pixel_text",
     "category": "extra_unthemed"
+  },
+  {
+    "display_name": "小泰助手",
+    "packageName": "com.ttg.smarthome",
+    "activityName": "com.ttg.smarthome.activity.start.StartActivity",
+    "extra_components": [
+      "com.ttg.smarthome/com.ttg.smarthome.activity.main.MainActivity",
+      "com.tantron.assistant/com.tantron.assistant.MainActivity"
+    ],
+    "drawable": "xiaotai_assistant",
+    "category": "extra_unthemed"
   }
 ]

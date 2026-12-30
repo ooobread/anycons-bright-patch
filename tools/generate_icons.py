@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Generate all 81 Anycons Bright Patch SVGs, render 512x512 RGBA PNG drawables,
+Generate all Anycons Bright Patch SVGs, render 512x512 RGBA PNG drawables,
 generate Blueprint/Nova/ADW XML resources (appfilter.xml, drawable.xml, icon_pack.xml),
 and build docs/patch_preview_sheet.png.
 
@@ -138,7 +138,7 @@ def write_android_xmls(apps: list[dict[str, Any]]) -> None:
     af_lines = [
         '<?xml version="1.0" encoding="utf-8"?>',
         "<resources>",
-        "    <!-- Anycons Bright Patch for Niagara Launcher (81 apps) -->",
+        f"    <!-- Anycons Bright Patch for Niagara Launcher ({len(apps)} apps) -->",
         "",
     ]
     for a in apps:
@@ -150,6 +150,13 @@ def write_android_xmls(apps: list[dict[str, Any]]) -> None:
             f'        component="{xml_escape(comp)}"\n'
             f'        drawable="{xml_escape(a["drawable"])}" />'
         )
+        for ec in a.get("extra_components", []):
+            ec_comp = f"ComponentInfo{{{ec}}}"
+            af_lines.append(
+                f'    <item\n'
+                f'        component="{xml_escape(ec_comp)}"\n'
+                f'        drawable="{xml_escape(a["drawable"])}" />'
+            )
     af_lines.extend(["", "</resources>", ""])
     af_text = "\n".join(af_lines)
     (RES_DIR / "xml" / "appfilter.xml").write_text(af_text, encoding="utf-8")
@@ -210,7 +217,7 @@ def build_preview_sheet(apps: list[dict[str, Any]], orig_meta: dict[str, dict[st
     f_name = load_pil_font(15)
     f_small = load_pil_font(11)
 
-    draw.text((margin, margin), "Anycons Bright Patch — 81 枚增补图标新旧对比总览", fill=(245, 247, 250), font=f_title)
+    draw.text((margin, margin), f"Anycons Bright Patch — {len(apps)} 枚增补图标新旧对比总览", fill=(245, 247, 250), font=f_title)
     draw.text(
         (margin, margin + 42),
         "每卡从左到右：旧版 Niagara 通用图标  |  官方原 App 图标  →  新版 Anycons Bright 专属补丁图标 (512×512)",
@@ -285,28 +292,16 @@ def main() -> int:
     from icon_catalog import BESPOKE_ICONS, MONO_VECTOR_SPEC
 
     work_dir = Path(args.work_dir) if args.work_dir else None
+    apps = json.loads(MANIFEST_JSON.read_text(encoding="utf-8"))
     orig_meta: dict[str, dict[str, Any]] = {}
     if work_dir and (work_dir / "target_apps_81.json").exists():
         raw_targets = json.loads((work_dir / "target_apps_81.json").read_text(encoding="utf-8"))
-        apps = [
-            {
-                "display_name": t["display_name"],
-                "packageName": t["packageName"],
-                "activityName": t["activityName"],
-                "drawable": t["drawable"],
-                "category": t["category"],
-            }
-            for t in raw_targets
-        ]
         orig_meta = {t["packageName"]: t for t in raw_targets}
-        MANIFEST_JSON.write_text(json.dumps(apps, ensure_ascii=False, indent=2), encoding="utf-8")
-    else:
-        apps = json.loads(MANIFEST_JSON.read_text(encoding="utf-8"))
 
     vectors_path = (work_dir / "orig_icons" / "vectors.json") if work_dir else None
     vectors_map = json.loads(vectors_path.read_text(encoding="utf-8")) if (vectors_path and vectors_path.exists()) else {}
 
-    # Generate all 81 app icons
+    # Generate all app icons
     for a in apps:
         dr = a["drawable"]
         pkg = a["packageName"]

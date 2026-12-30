@@ -1,6 +1,6 @@
 # Anycons Bright Patch（Niagara Launcher 增补图标包）
 
-为 **Niagara Launcher（Anycons Bright 主题）** 打造的独立轻量补丁图标包（方案 1）：补齐未适配、复用通用兜底模板及“独苗”通用类别图标的 **81 款应用**，采用 `512×512` 矢量 SVG 渲染，像素级对齐 Anycons Bright 视觉规范。
+为 **Niagara Launcher（Anycons Bright 主题）** 打造的独立轻量补丁图标包（方案 1）：补齐未适配、复用通用兜底模板及“独苗”通用类别图标的 **82 款应用**，采用 `512×512` 矢量 SVG 渲染，像素级对齐 Anycons Bright 视觉规范。
 
 <p>
   <a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium%3A%2F%2Fadd%2Fhttps%3A%2F%2Fgithub.com%2Fooobread%2Fanycons-bright-patch">
@@ -14,10 +14,10 @@
 ![Anycons Bright Patch Preview](docs/patch_preview_sheet.png)
 
 ## 特性
-- **完整覆盖 81 款应用**：
+- **完整覆盖 82 款应用**：
   - `59` 款原本在 Niagara Anycons Bright 下复用通用模板的“撞脸”应用（如纯圆点、扳手、美元硬币、房屋、跑步小人、静态时钟、购物袋/车等）；
   - `20` 款只出现 1 次的“独苗”通用类别图标（如知乎、美团、铁路12306、携程旅行、中国国航、中国电信、FlClash、微信输入法、极空间、锐捷睿易等）；
-  - `2` 款额外增补应用（`Antigravity`、`Pixel Text`）。
+  - `3` 款额外增补应用（`Antigravity`、`Pixel Text`、`小泰助手`）。
 - **无损配合原生 Anycons Bright**：Niagara 全局继续保持内置 **Anycons → Bright**，仅对待补应用长按选图标，利用精确 `ComponentInfo{pkg/activity}` 的 `appfilter.xml` 自动置顶匹配。
 - **Anycons Bright 视觉规范**：
   - 画布：`512×512` RGBA（圆外透明）
@@ -42,13 +42,13 @@ anycons-bright-patch/
 │   ├── assets/{appfilter.xml, drawable.xml}
 │   ├── java/com/ooobread/anycons/bright/patch/MainActivity.java
 │   └── res/
-│       ├── drawable-nodpi/*.png      # 81 枚 512x512 RGBA 图标 + ic_pack_logo.png
+│       ├── drawable-nodpi/*.png      # 82 枚 512x512 RGBA 图标 + ic_pack_logo.png
 │       ├── values/{strings.xml, icon_pack.xml}
 │       └── xml/{appfilter.xml, drawable.xml}
 ├── svg/*.svg                         # 全部可编辑 512x512 矢量源码
-├── docs/patch_preview_sheet.png      # 81 枚新旧对比总览图
+├── docs/patch_preview_sheet.png      # 82 枚新旧对比总览图
 ├── tools/
-│   ├── apps_manifest.json            # 81 款应用包名 / Activity 清单
+│   ├── apps_manifest.json            # 82 款应用包名 / Activity 清单
 │   ├── icon_catalog.py               # SVG 矢量设计定义
 │   ├── generate_icons.py             # SVG 生成与 PNG 渲染脚本
 │   └── build_apk.py                  # 免 Gradle 极速编译、4 字节对齐与 v1/v2/v3 签名脚本

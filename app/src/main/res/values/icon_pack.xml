@@ -82,6 +82,7 @@
         <item>key_attestation</item>
         <item>antigravity</item>
         <item>pixel_text</item>
+        <item>xiaotai_assistant</item>
     </string-array>
     <string-array name="all_icons" translatable="false">
         <item>aa_anything</item>
@@ -165,5 +166,6 @@
         <item>key_attestation</item>
         <item>antigravity</item>
         <item>pixel_text</item>
+        <item>xiaotai_assistant</item>
     </string-array>
 </resources>
