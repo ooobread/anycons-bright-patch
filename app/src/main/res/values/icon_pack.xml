@@ -85,6 +85,7 @@
         <item>xiaotai_assistant</item>
         <item>anyauto</item>
         <item>unknownauto</item>
+        <item>csg_palmhall</item>
     </string-array>
     <string-array name="all_icons" translatable="false">
         <item>aa_anything</item>
@@ -171,5 +172,6 @@
         <item>xiaotai_assistant</item>
         <item>anyauto</item>
         <item>unknownauto</item>
+        <item>csg_palmhall</item>
     </string-array>
 </resources>

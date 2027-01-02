@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Anycons Bright Patch for Niagara Launcher (84 apps) -->
+    <!-- Anycons Bright Patch for Niagara Launcher (85 apps) -->
 
     <!-- AA Anything -->
     <item
@@ -344,5 +344,21 @@
     <item
         component="ComponentInfo{com.mag.unknownauto/com.mag.unknownauto.InstallActivity}"
         drawable="unknownauto" />
+    <!-- 南网在线 -->
+    <item
+        component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.MainActivity}"
+        drawable="csg_palmhall" />
+    <item
+        component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.SplashActivity}"
+        drawable="csg_palmhall" />
+    <item
+        component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.WelcomeActivity}"
+        drawable="csg_palmhall" />
+    <item
+        component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.activity.SplashActivity}"
+        drawable="csg_palmhall" />
+    <item
+        component="ComponentInfo{com.csg.palmhall/com.csg.palmhall.ui.SplashActivity}"
+        drawable="csg_palmhall" />
 
 </resources>

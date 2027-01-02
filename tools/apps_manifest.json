@@ -590,5 +590,18 @@
     "activityName": "com.mag.unknownauto.InstallActivity",
     "drawable": "unknownauto",
     "category": "extra_unthemed"
+  },
+  {
+    "display_name": "南网在线",
+    "packageName": "com.csg.palmhall",
+    "activityName": "com.csg.palmhall.MainActivity",
+    "extra_components": [
+      "com.csg.palmhall/com.csg.palmhall.SplashActivity",
+      "com.csg.palmhall/com.csg.palmhall.WelcomeActivity",
+      "com.csg.palmhall/com.csg.palmhall.activity.SplashActivity",
+      "com.csg.palmhall/com.csg.palmhall.ui.SplashActivity"
+    ],
+    "drawable": "csg_palmhall",
+    "category": "extra_unthemed"
   }
 ]

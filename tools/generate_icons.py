@@ -168,7 +168,7 @@ def write_android_xmls(apps: list[dict[str, Any]]) -> None:
     dr_lines = [
         '<?xml version="1.0" encoding="utf-8"?>',
         "<resources>",
-        "    <version>3</version>",
+        "    <version>4</version>",
         f'    <category title="重复模板修复 ({len(dups)})" />',
     ]
     for a in dups:

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <version>3</version>
+    <version>4</version>
     <category title="重复模板修复 (59)" />
     <item drawable="aa_anything" />
     <item drawable="airpush" />
@@ -61,7 +61,7 @@
     <item drawable="podcast_cosmos" />
     <item drawable="tencent_qqlive" />
     <item drawable="vidhub" />
-    <category title="独苗与增补修复 (25)" />
+    <category title="独苗与增补修复 (26)" />
     <item drawable="zspace" />
     <item drawable="ruijie_ywl" />
     <item drawable="ctrip" />
@@ -87,4 +87,5 @@
     <item drawable="xiaotai_assistant" />
     <item drawable="anyauto" />
     <item drawable="unknownauto" />
+    <item drawable="csg_palmhall" />
 </resources>
